@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 ## Data
 
-The processed dataset will be released on Zenodo; see the Data availability statement of the paper.
+The processed dataset is available on Zenodo (https://doi.org/10.5281/zenodo.24564456).
 Whole core images were assigned to the training or test set at random within each Dunham texture class
 (1,820 training and 2,791 test patches), so that all patches from one core image fall in the same set.
 
